@@ -1,0 +1,625 @@
+[
+  {
+    "name": "Hu Tao",
+    "game": "Genshin Impact",
+    "faction": "Liyue",
+    "element": "Pyro",
+    "role": "Main DPS",
+    "weapon": "Polearm",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Hu+Tao"
+  },
+  {
+    "name": "Raiden Shogun",
+    "game": "Genshin Impact",
+    "faction": "Inazuma",
+    "element": "Electro",
+    "role": "Main DPS",
+    "weapon": "Polearm",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Raiden+Shogun"
+  },
+  {
+    "name": "Neuvillette",
+    "game": "Genshin Impact",
+    "faction": "Fontaine",
+    "element": "Hydro",
+    "role": "Main DPS",
+    "weapon": "Catalyst",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Neuvillette"
+  },
+  {
+    "name": "Arlecchino",
+    "game": "Genshin Impact",
+    "faction": "Fontaine",
+    "element": "Pyro",
+    "role": "Main DPS",
+    "weapon": "Polearm",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Arlecchino"
+  },
+  {
+    "name": "Kazuha",
+    "game": "Genshin Impact",
+    "faction": "Inazuma",
+    "element": "Anemo",
+    "role": "Support",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Kazuha"
+  },
+  {
+    "name": "Nahida",
+    "game": "Genshin Impact",
+    "faction": "Sumeru",
+    "element": "Dendro",
+    "role": "Sub DPS",
+    "weapon": "Catalyst",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Nahida"
+  },
+  {
+    "name": "Furina",
+    "game": "Genshin Impact",
+    "faction": "Fontaine",
+    "element": "Hydro",
+    "role": "Support",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Furina"
+  },
+  {
+    "name": "Zhongli",
+    "game": "Genshin Impact",
+    "faction": "Liyue",
+    "element": "Geo",
+    "role": "Support",
+    "weapon": "Polearm",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Zhongli"
+  },
+  {
+    "name": "Bennett",
+    "game": "Genshin Impact",
+    "faction": "Mondstadt",
+    "element": "Pyro",
+    "role": "Support",
+    "weapon": "Sword",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Bennett"
+  },
+  {
+    "name": "Xiangling",
+    "game": "Genshin Impact",
+    "faction": "Liyue",
+    "element": "Pyro",
+    "role": "Sub DPS",
+    "weapon": "Polearm",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Xiangling"
+  },
+  {
+    "name": "Xingqiu",
+    "game": "Genshin Impact",
+    "faction": "Liyue",
+    "element": "Hydro",
+    "role": "Sub DPS",
+    "weapon": "Sword",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Xingqiu"
+  },
+  {
+    "name": "Fischl",
+    "game": "Genshin Impact",
+    "faction": "Mondstadt",
+    "element": "Electro",
+    "role": "Sub DPS",
+    "weapon": "Bow",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Fischl"
+  },
+  {
+    "name": "Ayaka",
+    "game": "Genshin Impact",
+    "faction": "Inazuma",
+    "element": "Cryo",
+    "role": "Main DPS",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Ayaka"
+  },
+  {
+    "name": "Ganyu",
+    "game": "Genshin Impact",
+    "faction": "Liyue",
+    "element": "Cryo",
+    "role": "Main DPS",
+    "weapon": "Bow",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Ganyu"
+  },
+  {
+    "name": "Alhaitham",
+    "game": "Genshin Impact",
+    "faction": "Sumeru",
+    "element": "Dendro",
+    "role": "Main DPS",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Alhaitham"
+  },
+  {
+    "name": "Navia",
+    "game": "Genshin Impact",
+    "faction": "Fontaine",
+    "element": "Geo",
+    "role": "Main DPS",
+    "weapon": "Claymore",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Navia"
+  },
+  {
+    "name": "Kinich",
+    "game": "Genshin Impact",
+    "faction": "Natlan",
+    "element": "Dendro",
+    "role": "Main DPS",
+    "weapon": "Claymore",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Kinich"
+  },
+  {
+    "name": "Mualani",
+    "game": "Genshin Impact",
+    "faction": "Natlan",
+    "element": "Hydro",
+    "role": "Main DPS",
+    "weapon": "Catalyst",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Mualani"
+  },
+  {
+    "name": "Xilonen",
+    "game": "Genshin Impact",
+    "faction": "Natlan",
+    "element": "Geo",
+    "role": "Support",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Xilonen"
+  },
+  {
+    "name": "Klee",
+    "game": "Genshin Impact",
+    "faction": "Mondstadt",
+    "element": "Pyro",
+    "role": "Main DPS",
+    "weapon": "Catalyst",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Klee"
+  },
+  {
+    "name": "Aloy",
+    "game": "Genshin Impact",
+    "faction": "Outlander",
+    "element": "Cryo",
+    "role": "Main DPS",
+    "weapon": "Bow",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Aloy"
+  },
+  {
+    "name": "Kafka",
+    "game": "Honkai Star Rail",
+    "faction": "Stellaron Hunters",
+    "element": "Lightning",
+    "role": "DoT DPS",
+    "path": "Nihility",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Kafka"
+  },
+  {
+    "name": "Acheron",
+    "game": "Honkai Star Rail",
+    "faction": "Galaxy Ranger",
+    "element": "Lightning",
+    "role": "Main DPS",
+    "path": "Nihility",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Acheron"
+  },
+  {
+    "name": "Firefly",
+    "game": "Honkai Star Rail",
+    "faction": "Stellaron Hunters",
+    "element": "Fire",
+    "role": "Break DPS",
+    "path": "Destruction",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Firefly"
+  },
+  {
+    "name": "The Dahlia",
+    "game": "Honkai Star Rail",
+    "faction": "Ever-Flame Mansion",
+    "element": "Fire",
+    "role": "DoT DPS",
+    "path": "Nihility",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=The+Dahlia"
+  },
+  {
+    "name": "Feixiao",
+    "game": "Honkai Star Rail",
+    "faction": "Xianzhou Yaoqing",
+    "element": "Wind",
+    "role": "Main DPS",
+    "path": "Hunt",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Feixiao"
+  },
+  {
+    "name": "Boothill",
+    "game": "Honkai Star Rail",
+    "faction": "Galaxy Ranger",
+    "element": "Physical",
+    "role": "Break DPS",
+    "path": "Hunt",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Boothill"
+  },
+  {
+    "name": "Aventurine",
+    "game": "Honkai Star Rail",
+    "faction": "IPC",
+    "element": "Imaginary",
+    "role": "Sustain",
+    "path": "Preservation",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Aventurine"
+  },
+  {
+    "name": "Ruan Mei",
+    "game": "Honkai Star Rail",
+    "faction": "Genius Society",
+    "element": "Ice",
+    "role": "Support",
+    "path": "Harmony",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Ruan+Mei"
+  },
+  {
+    "name": "Blade",
+    "game": "Honkai Star Rail",
+    "faction": "Stellaron Hunters",
+    "element": "Wind",
+    "role": "Main DPS",
+    "path": "Destruction",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Blade"
+  },
+  {
+    "name": "Jingliu",
+    "game": "Honkai Star Rail",
+    "faction": "Xianzhou Luofu",
+    "element": "Ice",
+    "role": "Main DPS",
+    "path": "Destruction",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Jingliu"
+  },
+  {
+    "name": "Black Swan",
+    "game": "Honkai Star Rail",
+    "faction": "Garden of Recollection",
+    "element": "Wind",
+    "role": "DoT DPS",
+    "path": "Nihility",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Black+Swan"
+  },
+  {
+    "name": "Fu Xuan",
+    "game": "Honkai Star Rail",
+    "faction": "Xianzhou Xianzhou",
+    "element": "Quantum",
+    "role": "Sustain",
+    "path": "Preservation",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Fu+Xuan"
+  },
+  {
+    "name": "Bronya",
+    "game": "Honkai Star Rail",
+    "faction": "Belobog",
+    "element": "Wind",
+    "role": "Support",
+    "path": "Harmony",
+    "rarity": 5,
+    "image": "https://via.placeholder.com/150?text=Bronya"
+  },
+  {
+    "name": "Gallagher",
+    "game": "Honkai Star Rail",
+    "faction": "Penacony",
+    "element": "Fire",
+    "role": "Healer",
+    "path": "Abundance",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Gallagher"
+  },
+  {
+    "name": "Pela",
+    "game": "Honkai Star Rail",
+    "faction": "Belobog",
+    "element": "Ice",
+    "role": "Debuffer",
+    "path": "Nihility",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Pela"
+  },
+  {
+    "name": "Tingyun",
+    "game": "Honkai Star Rail",
+    "faction": "Xianzhou Luofu",
+    "element": "Lightning",
+    "role": "Support",
+    "path": "Harmony",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Tingyun"
+  },
+  {
+    "name": "Asta",
+    "game": "Honkai Star Rail",
+    "faction": "Herta Space Station",
+    "element": "Fire",
+    "role": "Support",
+    "path": "Harmony",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Asta"
+  },
+  {
+    "name": "Luka",
+    "game": "Honkai Star Rail",
+    "faction": "Belobog",
+    "element": "Physical",
+    "role": "DoT DPS",
+    "path": "Nihility",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Luka"
+  },
+  {
+    "name": "March 7th",
+    "game": "Honkai Star Rail",
+    "faction": "Astral Express",
+    "element": "Ice",
+    "role": "Preservation",
+    "path": "Preservation",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=March+7th"
+  },
+  {
+    "name": "Herta",
+    "game": "Honkai Star Rail",
+    "faction": "Herta Space Station",
+    "element": "Ice",
+    "role": "AoE DPS",
+    "path": "Erudition",
+    "rarity": 4,
+    "image": "https://via.placeholder.com/150?text=Herta"
+  },
+  {
+    "name": "Ellen Joe",
+    "game": "Zenless Zone Zero",
+    "faction": "Victoria Housekeeping",
+    "element": "Ice",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/ellen.png"
+  },
+  {
+    "name": "Ceasar",
+    "game": "Zenless Zone Zero",
+    "faction": "Sons of Calydon",
+    "element": "Physical",
+    "role": "Support",
+    "specialty": "Defense",
+    "rarity": 5,
+    "image": "images/ceasar.png"
+  }
+  ,
+  {
+    "name": "Anton Ivanov",
+    "game": "Zenless Zone Zero",
+    "faction": "Belobog Heavy Industries",
+    "element": "Electric",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/anton.png"
+  },
+  {
+    "name": "Ben Bigger",
+    "game": "Zenless Zone Zero",
+    "faction": "Belobog Heavy Industries",
+    "element": "Fire",
+    "role": "Support",
+    "specialty": "Defense",
+    "rarity": 4,
+    "image": "images/ben.png"
+  },
+  {
+    "name": "Billy Kid",
+    "game": "Zenless Zone Zero",
+    "faction": "Cunning Hares",
+    "element": "Physical",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/billy.png"
+  },
+  {
+    "name": "Corin Wickes",
+    "game": "Zenless Zone Zero",
+    "faction": "Victoria Housekeeping",
+    "element": "Physical",
+    "role": "Support",
+    "specialty": "Attack",
+    "rarity": 4,
+    "image": "images/corin.png"
+  },
+  {
+    "name": "Anby Demara",
+    "game": "Zenless Zone Zero",
+    "faction": "Cunning Hares",
+    "element": "Electric",
+    "role": "Sub DPS",
+    "specialty": "Stun",
+    "rarity": 4,
+    "image": "images/anby.png"
+  },
+  {
+    "name": "Evelyn Chevalier",
+    "game": "Zenless Zone Zero",
+    "faction": "Stars of Lyra",
+    "element": "Fire",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/evelyn.png"
+  },
+  {
+    "name": "Grace Howard",
+    "game": "Zenless Zone Zero",
+    "faction": "Belobog Heavy Industries",
+    "element": "Electric",
+    "role": "Support",
+    "specialty": "Anomaly",
+    "rarity": 5,
+    "image": "images/grace.png"
+  },
+  {
+    "name": "Hoshimi Miyabi",
+    "game": "Zenless Zone Zero",
+    "faction": "Hollow Special Operations Section 6",
+    "element": "Ice",
+    "role": "Main DPS",
+    "specialty": "Anomaly",
+    "rarity": 5,
+    "image": "images/miyabi.png"
+  },
+  {
+    "name": "Hugo Vlad",
+    "game": "Zenless Zone Zero",
+    "faction": "Mockingbird",
+    "element": "Ice",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/hugo.png"
+  },
+  {
+    "name": "Ju Fufu",
+    "game": "Zenless Zone Zero",
+    "faction": "Yunkui Summit",
+    "element": "Fire",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/ju_fufu.png"
+  },
+  {
+    "name": "Koleda Belobog",
+    "game": "Zenless Zone Zero",
+    "faction": "Belobog Heavy Industries",
+    "element": "Fire",
+    "role": "Main DPS",
+    "specialty": "Stun",
+    "rarity": 5,
+    "image": "images/koleda.png"
+  },
+  {
+    "name": "Komano Manato",
+    "game": "Zenless Zone Zero",
+    "faction": "Spook Shack",
+    "element": "Fire",
+    "role": "Support",
+    "specialty": "Assist",
+    "rarity": 4,
+    "image": "images/manato.png"
+  },
+  {
+    "name": "Lighter",
+    "game": "Zenless Zone Zero",
+    "faction": "Sons of Calydon",
+    "element": "Fire",
+    "role": "Main DPS",
+    "specialty": "Stun",
+    "rarity": 5,
+    "image": "images/lighter.png"
+  },
+  {
+    "name": "Luciana de Montefio",
+    "game": "Zenless Zone Zero",
+    "faction": "Sons of Calydon",
+    "element": "Fire",
+    "role": "Support",
+    "specialty": "Support",
+    "rarity": 4,
+    "image": "images/lucy.png"
+  },
+  {
+    "name": "Lucia Elowen",
+    "game": "Zenless Zone Zero",
+    "faction": "Spook Shack",
+    "element": "Ether",
+    "role": "Support",
+    "specialty": "Strike",
+    "rarity": 5,
+    "image": "images/lucia.png"
+
+  },
+  {
+    "name": "Nekomiya Mana",
+    "game": "Zenless Zone Zero",
+    "faction": "Cunning Hares",
+    "element": "Physical",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/nekomata.png"
+  },
+  {
+    "name": "Nicole Demara",
+    "game": "Zenless Zone Zero",
+    "faction": "Cunning Hares",
+    "element": "Ether",
+    "role": "Support",
+    "specialty": "Support",
+    "rarity": 4,
+    "image": "images/nicole.png"
+  },
+  {
+    "name": "Orphie Magnusson & Magus",
+    "game": "Zenless Zone Zero",
+    "faction": "Obol Squad",
+    "element": "Fire",
+    "role": "Main DPS",
+    "specialty": "Attack",
+    "rarity": 5,
+    "image": "images/orphie.png"
+  },
+  {
+    "name": "Pan Yinhu",
+    "game": "Zenless Zone Zero",
+    "faction": "Yunkui Summit",
+    "element": "Physical",
+    "role": "Support",
+    "specialty": "Defense",
+    "rarity": 5,
+    "image": "images/pan_yinhu.png"
+  }
+
+]
